@@ -120,3 +120,7 @@ build/eventprobe --cursortest > probe.log    # also: --passive, --level=N
 - `CGVirtualDisplay` and the `SetsCursorInBackground` property (used to hide the pointer while
   PortraitPad borrows it) are private APIs. They still work on macOS 27.
 - The real Sidecar desktop still exists behind the picture. A window dragged onto it is hidden.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
